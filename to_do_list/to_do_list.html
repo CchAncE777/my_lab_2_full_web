@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do list</title>
+    <link rel="stylesheet" href="my_to_do_list.css">
+</head>
+<body>
+    <main>
+        <div class="main_list">
+            <h1>To Do List</h1>
+            <div class="add_task">
+                <input class="input_task" id='input_task' type="text" placeholder="Введите задание">
+                <button class="button_task" id="button_task">Добавить</button>
+            </div>
+            <h2>Список заданий</h2>
+        </div>
+        <div id="task" class="main_tasks">
+            <!--Наш список заданий-->
+        </div>
+    </main>
+    <footer>
+        <div class="footer_counts">
+            <p>Completed: <span id="completed_count">0</span></p>
+            <p>Uncompleted: <span id="uncompleted_count">0</span></p>
+        </div>
+    </footer>
+    <script src="my_to_do_list.js"></script>
+</body>
+</html>

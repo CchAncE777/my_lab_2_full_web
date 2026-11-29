@@ -1,0 +1,42 @@
+body{
+    background-color: #A67B5B;
+}
+
+img {
+  width: 800px;
+  height: 600px;
+  object-fit: cover;
+}
+
+.Gallery{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column; 
+    margin: 0 auto;  
+    padding: 0 auto;
+    background-color: #C3B091;
+    max-width: 1000px;
+    padding-bottom: 50px;
+}
+
+.our_slider{
+    display: flex;
+    align-items: center;      
+    justify-content: center;  
+    gap: 15px; 
+}
+
+.left_button,
+.right_button{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    background-color: #28a745;
+    color: white;
+    border: none; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
