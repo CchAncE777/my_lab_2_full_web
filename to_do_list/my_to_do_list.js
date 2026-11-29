@@ -50,8 +50,8 @@ function addTaskText() {
 
 function createDeleteButton(contentMode, task, id) {
     let deleteButton = document.createElement('button')
-
-    deleteButton.innerText = 'Удалить'
+    deleteButton.classList.add('button_task')
+    deleteButton.innerText = 'Delete'
     contentMode.append(deleteButton)
 
     deleteButton.addEventListener('click', () => {
@@ -67,6 +67,7 @@ function deleteTask(task, id) {
 
 function createEditButton(contentMode, taskDiv, task) {
     let editButton = document.createElement('button')
+    editButton.classList.add('button_task')
     editButton.innerText = 'edit'
     contentMode.append(editButton)
 
@@ -96,6 +97,7 @@ function createEditWindow(contentMode, taskDiv, task) {
 
 function createSaveButton(editMode, contentMode, task, editInput) {
     let saveButton = document.createElement('button')
+    saveButton.classList.add('button_task')
     saveButton.innerText = 'save'
     editMode.append(saveButton)
 
@@ -123,15 +125,15 @@ function cancelEditMode(contentMode, editMode, task) {
     task.statusEdit = false
 }
 
-function cancelSaveMode(editMode, contentMode, task) {
-    task.text = neditInput.value.trim()
+function cancelSaveMode(editMode, contentMode, task, editInput) {
+    task.text = editInput.value.trim()
     let taskText = contentMode.querySelector('p')
 
     if (taskText) {
         taskText.innerText = task.text
     }
-    
-    contentMode.style.display = ''   
+
+    contentMode.style.display = ''
     editMode.remove()
     task.statusEdit = false   
 }
