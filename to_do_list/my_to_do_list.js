@@ -125,12 +125,10 @@ function cancelEditMode(contentMode, editMode, task) {
 
 function cancelSaveMode(editMode, contentMode, task) {
     let newText = editInput.value.trim()
-    if (newText !== '') {
-        task.text = newText
-        let taskText = contentMode.querySelector('p')
-        if (taskText) {
-            taskText.innerText = task.text
-        }
+    task.text = newText
+    let taskText = contentMode.querySelector('p')
+    if (taskText) {
+        taskText.innerText = task.text
     }
     contentMode.style.display = ''   
     editMode.remove()
